@@ -1,6 +1,6 @@
 # BluKernel
 
-*[Versione italiana](README.md)*
+*[English Version](README.en.md)*
 
 A small hobby operating system for x86 (32 and 64 bit), written from scratch in C and Assembly. A learning project. The interface is in Italian.
 
