@@ -1,6 +1,6 @@
 # BluKernel
 
-*[English version](README.en.md)*
+*[Versione Italiana](README.md)*
 
 Piccolo sistema operativo hobby per x86 (32 e 64 bit), scritto da zero in C e Assembly. È un progetto per imparare.
 
